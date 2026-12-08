@@ -22,7 +22,7 @@
 
       go-standard = {
         pname = "template-arch-lint";
-        vendorHash = "sha256-xCPaZ7ZRz60EihO2ZOXmJgavHDtyPSir6u5mHPoAZ/0=";
+        vendorHash = "sha256-vaflMh8hbdRWjs4RpU3zZkPp6r+wAwx0jFUtKvCFPPI=";
         description = "Architecture linter template for Go";
         enableTempl = true;
         subPackages = [ "cmd" ];
