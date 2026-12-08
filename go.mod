@@ -5,8 +5,8 @@ go 1.27.1
 require (
 	charm.land/log/v2 v2.0.1
 	github.com/go-playground/validator/v10 v10.30.6
-	github.com/larsartmann/go-branded-id v0.7.0
-	github.com/larsartmann/httputil v1.8.0
+	github.com/larsartmann/go-branded-id v0.8.0
+	github.com/larsartmann/httputil v1.9.1
 	github.com/onsi/ginkgo/v2 v2.26.0
 	github.com/onsi/gomega v1.44.0
 	github.com/samber/lo v1.53.0
@@ -155,8 +155,8 @@ require (
 	github.com/kulti/thelper v0.7.1 // indirect
 	github.com/kunwardeep/paralleltest v1.0.15 // indirect
 	github.com/larsartmann/go-error-family v0.12.0 // indirect
-	github.com/larsartmann/go-etag/entitytag v0.6.1 // indirect
-	github.com/larsartmann/go-etag/server v0.6.1 // indirect
+	github.com/larsartmann/go-etag/entitytag v0.6.2 // indirect
+	github.com/larsartmann/go-etag/server v0.6.2 // indirect
 	github.com/lasiar/canonicalheader v1.1.2 // indirect
 	github.com/ldez/exptostd v0.4.5 // indirect
 	github.com/ldez/gomoddirectives v0.7.1 // indirect
